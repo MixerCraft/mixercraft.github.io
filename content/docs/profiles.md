@@ -33,10 +33,14 @@ A group is a channel. It joins controls to jobs:
 | Job | Controls | Indicators |
 |---|---|---|
 | **Volume** | The fader or knob | Motor fader, ring or LED bar |
+| **Gain** | A second fader or knob for the channel's gain | None |
+| **Temperature**, **Hue**, **Saturation** | A fader or knob for that part of a light | None |
 | **Peak meter** | None | Lights that show the sound level |
 | **Mute** | The button that mutes | Its light |
 | **Assign** | The button that assigns the app in front, or clears the channel | Its light |
 | **Run** | The button that makes the channel's device the default | Its light |
+
+**Volume** is the fader. On a controller with a knob above each fader, put the knob on **Gain**. If the same channel is used for a light, list that knob under **Temperature** as well: MixerCraft uses whichever job suits what the channel controls.
 
 A button marked **(auto)** in the indicator list lights itself. Buttons that are in no group appear on the [Buttons](/docs/buttons/) page.
 
