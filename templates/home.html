@@ -1,0 +1,78 @@
+---
+title: MixerCraft: put every app on its own fader
+description: Free, open source volume control for Windows with a MIDI controller. Give every app, game, microphone and device its own fader, and turn spare buttons into shortcuts, soundboard pads and record buttons.
+---
+<section class="hero wrap">
+<h1>Put every app on its own fader</h1>
+<p class="lead">MixerCraft lets a MIDI controller run the volume of your game, your music, your voice chat and your microphone on Windows. Spare buttons become shortcuts, soundboard pads and record buttons.</p>
+<p class="actions"><a class="btn big" href="{{zip}}" data-zip>Download MixerCraft <span data-version>{{version}}</span></a> <a class="btn big quiet" href="/docs/quick-start/">Set it up</a></p>
+<p class="fine">Free and open source, for Windows 10 and 11. No installer and no account.</p>
+</section>
+
+<section class="console" aria-label="Try it: a small working mixer">
+<div class="slab">
+<div class="strips" data-strips></div>
+<div class="pad-side">
+<div class="lcd" data-lcd aria-live="polite"><b>Pad</b><span>Press me</span></div>
+<button type="button" class="pad" data-pad>Pad</button>
+<p>Press once, press twice, or hold.<br>Each does something different.</p>
+</div>
+</div>
+<div class="osd" data-osd aria-hidden="true"><b></b><i><em></em></i><span></span></div>
+<p class="console-note">Go on, move a fader. This one only pretends; the real one moves your PC's volumes.</p>
+</section>
+
+<section class="wrap wide-shot">
+<h2>The same thing, on your screen</h2>
+<p>Each strip follows one fader or knob on your controller. Choose what it controls from a list of the apps that are playing sound, and the lights and motor faders on the controller keep up with the screen.</p>
+{{shot:mixer|The MixerCraft mixer page with nine channels: master volume, Spotify, Discord, the focused app, a game, a muted microphone, and a browser and video player sharing one fader}}
+</section>
+
+<section class="wrap split">
+<div><h2>One button, several jobs</h2>
+<p>Press, press twice, hold: each gesture on a button has its own list of actions. Skip a track, swap from speakers to headphones, start a program, send a key combination, or play a sound.</p>
+<p><a href="/docs/buttons/">How buttons and gestures work</a></p></div>
+{{shot:crop-buttons|A button with three gestures: press once, hold and press twice. Hold records a voice note from the microphone}}
+</section>
+
+<section class="wrap split">
+<div><h2>A soundboard with a trim tool</h2>
+<p>Drop in a WAV, MP3, FLAC, OGG or M4A file, trim it on the waveform and set its speed and volume. Record your own from a microphone, a speaker or a single app. With a virtual cable, the people in your call hear it too.</p>
+<p><a href="/tutorials/build-a-soundboard/">Build a soundboard</a></p></div>
+{{shot:crop-sound|The soundboard editor with a trimmed waveform, output device, speed and volume}}
+</section>
+
+<section class="wrap split">
+<div><h2>Faders that feel right</h2>
+<p>Pick a curve or draw your own, limit how loud a channel can go, and stop volume jumps with pickup. Choose what every light and ring shows: the volume, the live audio level, or nothing at all.</p>
+<p><a href="/docs/channel-settings/">Channel settings</a></p></div>
+{{shot:crop-channel|Fader curves to choose from: linear, exponential, logarithmic, S-curve and custom}}
+</section>
+
+<section class="gear-band"><div class="wrap">
+<h2>{{controllers}} controllers are ready to go</h2>
+<p>Load the profile for yours and its faders, knobs, buttons and lights are already mapped. For anything else that sends MIDI, move a control and MixerCraft learns it.</p>
+<ul class="gear-strip">{{gear}}</ul>
+<p><a class="btn" href="/controllers/">See all controllers</a> <a class="btn quiet" href="/tutorials/teach-a-controller/">Teach it yours</a></p>
+</div></section>
+
+<section class="wrap">
+<h2>Plugins add more to control</h2>
+<p class="measure">Put Discord mute, a friend's voice or your studio lights on the same controller. Plugins made for MIDI Mixer run unchanged.</p>
+<ul class="cards plugins">{{plugin_cards}}</ul>
+<p><a href="/plugins/">All plugins</a></p>
+</section>
+
+<section class="wrap split text">
+<div><h2>Moving from MIDI Mixer?</h2>
+<p>MixerCraft reads MIDI Mixer profiles, copies across the plugins you installed there, and exports profiles that still open in MIDI Mixer.</p>
+<p><a href="/tutorials/move-from-midi-mixer/">Move over in five steps</a></p></div>
+<div><h2>Yours to keep, and to change</h2>
+<p>MixerCraft is written in Rust and released under the MIT licence. It lives in one folder that you can put on a USB stick, and nothing about you is collected.</p>
+<p><a href="{{app}}">Read the source code</a></p></div>
+</section>
+
+<section class="wrap last">
+<h2>Get your hands on the volume</h2>
+<p class="actions"><a class="btn big" href="{{zip}}" data-zip>Download MixerCraft <span data-version>{{version}}</span></a> <a class="btn big kofi" href="{{kofi}}" rel="noopener">Donate on Ko-fi</a></p>
+</section>

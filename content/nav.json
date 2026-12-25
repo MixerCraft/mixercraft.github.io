@@ -1,0 +1,10 @@
+{
+  "docs": [
+    { "title": "Start here", "pages": ["index", "install", "quick-start", "main-window"] },
+    { "title": "Using MixerCraft", "pages": ["mixer", "channel-settings", "profiles", "buttons", "soundboard", "recording", "virtual-microphone", "lights", "scribble-strips", "on-screen-display", "plugins", "store"] },
+    { "title": "Settings and files", "pages": ["settings", "themes", "updates", "folders", "privacy"] },
+    { "title": "Help", "pages": ["troubleshooting", "faq", "compatibility"] },
+    { "title": "Make and share", "pages": ["share-a-profile", "share-a-plugin", "write-a-plugin", "plugin-screens", "build-from-source", "development"] }
+  ],
+  "tutorials": ["first-mix", "teach-a-controller", "switch-headphones", "build-a-soundboard", "sounds-in-a-call", "control-discord", "control-key-lights", "move-from-midi-mixer"]
+}

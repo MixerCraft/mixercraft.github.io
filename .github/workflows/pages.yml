@@ -1,0 +1,52 @@
+name: Publish the website
+
+# Builds the site from this repository and from MixerCraft, MixerCraft-Profiles and MixerCraft-Plugins, and
+# publishes it with GitHub Pages. It runs when this repository changes, every hour to pick up changes in
+# the others, and from Actions > Publish the website > Run workflow.
+# One-time setup: Settings > Pages > Build and deployment > Source: "GitHub Actions".
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the MixerCraft repositories
+        run: |
+          mkdir sources
+          git clone --filter=blob:none https://github.com/MixerCraft/MixerCraft sources/MixerCraft
+          git clone --depth 1 https://github.com/MixerCraft/MixerCraft-Profiles sources/MixerCraft-Profiles
+          git clone --depth 1 https://github.com/MixerCraft/MixerCraft-Plugins sources/MixerCraft-Plugins
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python build.py --sources sources --out site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
