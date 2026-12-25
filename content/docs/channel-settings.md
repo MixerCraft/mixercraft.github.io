@@ -26,7 +26,7 @@ For a custom curve, drag a dot to move it, double-click the line to add one and 
 
 * **Invert** makes pushing the fader up lower the volume.
 * **Volume at the bottom of the fader** and **Volume at the top of the fader** limit the range. Set the top to 60 % and the channel can never go louder than that.
-* **Pickup** follows the setting on the Mixer page, or is always on or off for this channel.
+* **Pickup** can be **As set in Settings**, which follows the **Pickup** box on the Mixer page, or always on or off for this channel.
 
 ## Lights, rings and meters
 

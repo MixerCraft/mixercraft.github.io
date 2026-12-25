@@ -23,11 +23,28 @@ Select the plugin and press **Activate**. It starts again by itself the next tim
 The tabs are:
 
 * **Info.** What it does and how to set it up.
-* **Settings.** Changes take effect the next time the plugin starts.
+* **Settings.** Changes take effect the next time the plugin starts. **Restart plugin now** appears when you change one while it is running.
 * **Its own pages**, if it has any, such as **Discord** or **Lights**.
 * **Log.** What it has reported. Look here if it does not work.
 
-Its faders are then in the channel list on the [Mixer](/docs/mixer/) page, under its name, and its actions are on the [Buttons](/docs/buttons/) page.
+Its faders are then in the channel list on the [Mixer](/docs/mixer/) page and its actions are on the [Buttons](/docs/buttons/) page, under **Plugins** in both lists.
+
+## Sub-menus
+
+Select a plugin in either list to open it. A plugin with a lot to offer sorts it into sub-menus, such as one for each light or scene type.
+
+![The OBS Studio menus on a button](shot:plugin-menu)
+
+* The number beside a menu is how many things are in it. When something inside is chosen, it says so.
+* The row with the back arrow goes up a level.
+* The search box looks through the menu you are in and everything below it.
+* A list that already has a choice opens where that choice is.
+
+## Strips on a plugin's page
+
+Where a plugin's page has levels, such as audio sources or lights, they are strips like those on the Mixer page. Audio strips have a meter and a mute button. Light strips have **Temp**, **Hue** and **Sat** knobs where the light supports them, and a bulb to switch it on and off.
+
+![The OBS Studio plugin's Controls page](shot:plugin-obs)
 
 The line under the name shows the memory and processor it uses and how long it has been running.
 
@@ -41,4 +58,4 @@ When a newer version is in the store, MixerCraft offers it at start-up. **Update
 
 ## Plugins to try
 
-There are {{plugins}} plugins in the collection. [See them all](/plugins/), or follow the [Discord](/tutorials/control-discord/) and [Key Lights](/tutorials/control-key-lights/) tutorials.
+There are {{plugins}} plugins in the collection. [See them all](/plugins/), or follow the [Discord](/tutorials/control-discord/), [Key Lights](/tutorials/control-key-lights/) and [OBS Studio](/tutorials/control-obs/) tutorials.

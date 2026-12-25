@@ -29,7 +29,7 @@ The light glows as messages arrive.
 
 ## The bar at the bottom
 
-It shows the loaded profile, the version of MixerCraft, the MIDI input, the audio system and how many apps have sound, and the last MIDI message.
+On the left it shows the loaded profile, the MIDI input, the audio system, how many apps have sound and the last MIDI message. The version of MixerCraft is on the right.
 
 ## The tray
 

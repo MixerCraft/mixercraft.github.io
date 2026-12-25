@@ -16,9 +16,11 @@ Select the box beside a button and choose an action.
 | **Output devices**, **Input devices** | Make one device the Windows default, or cycle through several |
 | **Soundboard** | [Play a sound](/docs/soundboard/), [record](/docs/recording/), stop all sounds |
 | **Other** | Run a file or program, send a key combination |
-| A plugin's name | Whatever the plugin offers |
+| **Plugins** | Each running plugin's own actions, in [sub-menus](/docs/plugins/#sub-menus) |
 
 **Test** does the action straight away, without the controller.
+
+A button holds one action from each plugin. To do two things in the same plugin, such as changing scene and starting a recording, give them different [gestures](#gestures).
 
 ### Several actions on one button
 

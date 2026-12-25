@@ -75,9 +75,11 @@ code, pre, kbd { font-family: "Plex Mono", Consolas, monospace; font-size: .9em;
 .is-home main > .wrap:not(.hero) { padding-block: clamp(3rem, 6vw, 5rem) 0; }
 .is-home h2 { margin-bottom: .8rem; }
 .wide-shot > p { max-width: 44rem; margin-bottom: 1.8rem; }
+.wide-shot .shot { max-width: 56rem; margin-inline: auto; }
 .split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; }
 .split p + p { margin-top: .9rem; }
-.split .shot { max-width: none !important; }
+.split .shot { width: 100%; justify-self: center; }
+.split .shot img { width: auto; max-width: 100%; max-height: 26rem; margin-inline: auto; }
 .split.text { grid-template-columns: 1fr 1fr; align-items: start; }
 .last { padding-bottom: 6rem !important; }
 
