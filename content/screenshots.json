@@ -12,7 +12,9 @@
   { "shot": "store-plugins", "alt": "The plugin store", "caption": "The plugin store." },
   { "shot": "plugin-discord-screen", "alt": "The Discord plugin's page", "caption": "The Discord plugin's own page, with live controls." },
   { "shot": "plugin-keylights", "alt": "The Key Lights plugin's page", "caption": "The Key Lights plugin." },
-  { "shot": "mixer-light", "alt": "The Mixer page in the light theme", "caption": "The mixer in light mode." },
+  { "shot": "plugin-hue", "alt": "The Philips Hue plugin's Lights page", "caption": "The Philips Hue plugin, with lights, rooms and scenes." },
+  { "shot": "plugin-hue-setup", "alt": "Pairing a bridge and making actions for Philips Hue", "caption": "Pairing a Hue Bridge and making your own button actions." },
+  { "shot": "osd", "alt": "The on-screen display", "caption": "The on-screen display, at a level and muted." },
   { "shot": "settings-osd", "alt": "On-screen display settings", "caption": "On-screen display settings." },
   { "shot": "settings-diagnostics", "alt": "The Diagnostics tab", "caption": "Diagnostics, with every MIDI message as it arrives." }
 ]
