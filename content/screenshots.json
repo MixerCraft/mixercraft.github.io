@@ -1,0 +1,18 @@
+[
+  { "shot": "mixer", "alt": "The Mixer page", "caption": "The mixer: a strip for each fader or knob, with level meters, gain, mute, lock and settings." },
+  { "shot": "assign", "alt": "The list of things a channel can control", "caption": "Choosing what a channel controls. Tick several to drive them together." },
+  { "shot": "channel", "alt": "A channel's fader settings", "caption": "Channel settings: fader curve, range, pickup, lights and outputs." },
+  { "shot": "buttons", "alt": "The Buttons page", "caption": "Buttons, each with its own gestures and actions." },
+  { "shot": "button-actions", "alt": "The list of button actions", "caption": "The list of actions for a button." },
+  { "shot": "sound", "alt": "The soundboard editor", "caption": "The soundboard editor, with a trimmed sound." },
+  { "shot": "profiles", "alt": "The Profiles page", "caption": "Profiles, with the channels of the loaded one." },
+  { "shot": "profile-controls", "alt": "The controls in a profile", "caption": "Editing a profile's controls, with MIDI learn." },
+  { "shot": "profile-lights", "alt": "A profile's Lights tab", "caption": "What a profile's lights show unless a channel says otherwise." },
+  { "shot": "store-profiles", "alt": "The profile store", "caption": "The profile store." },
+  { "shot": "store-plugins", "alt": "The plugin store", "caption": "The plugin store." },
+  { "shot": "plugin-discord-screen", "alt": "The Discord plugin's page", "caption": "The Discord plugin's own page, with live controls." },
+  { "shot": "plugin-keylights", "alt": "The Key Lights plugin's page", "caption": "The Key Lights plugin." },
+  { "shot": "mixer-light", "alt": "The Mixer page in the light theme", "caption": "The mixer in light mode." },
+  { "shot": "settings-osd", "alt": "On-screen display settings", "caption": "On-screen display settings." },
+  { "shot": "settings-diagnostics", "alt": "The Diagnostics tab", "caption": "Diagnostics, with every MIDI message as it arrives." }
+]

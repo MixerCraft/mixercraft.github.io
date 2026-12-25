@@ -1,0 +1,18 @@
+{
+  "url": "https://mixercraft.github.io",
+  "github": "https://github.com/MixerCraft",
+  "repo": "mixercraft.github.io",
+  "kofi": "https://ko-fi.com/christianjameswatkins",
+  "feature_shots": {
+    "Mixer": "mixer",
+    "Controller settings (the cog on each channel and button)": "channel",
+    "Buttons": "buttons",
+    "Soundboard and recording": "sound",
+    "On screen and on the desk": "mixer-light",
+    "Everything else": "store-profiles"
+  },
+  "plugin_shots": {
+    "com.mixercraft.discord": "plugin-discord-screen",
+    "com.mixercraft.keylight": "plugin-keylights"
+  }
+}

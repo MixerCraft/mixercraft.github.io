@@ -1,0 +1,48 @@
+---
+title: The mixer
+description: What a channel can control, and every part of a channel strip.
+---
+Each strip on the **Mixer** page is a channel. Channels come from the loaded [profile](/docs/profiles/), one for each fader or knob group on your controller.
+
+![The Mixer page with nine channels](shot:mixer "Amber outline: locked. Red outline: muted.")
+
+## Choose what a channel controls
+
+Select the box at the top of a strip. The list has these sections:
+
+| Section | What is in it |
+|---|---|
+| **Follow desktop** | **Master volume**, and **Focus**, which is whichever app you are using at that moment |
+| **Virtual cables** | Inputs and outputs of virtual audio drivers, if you have any |
+| **Apps playing sound** | Every app that has played a sound |
+| **Inputs** and **Outputs** | Your microphones, speakers and headphones |
+| **Not available now** | Things you chose that are not running or not connected |
+| A plugin's name | Faders that a running plugin offers |
+
+Type in the search box to shorten the list. An app stays on its channel when you close it and works again the next time it plays sound. Choosing a device also makes it the Windows default.
+
+### Several things on one fader
+
+Tick more than one entry. The fader moves them all, and mute mutes them all.
+
+### From the controller
+
+If your profile has **Assign** buttons, bring an app to the front and press the button on an empty channel: the app goes on that channel. Press it on a channel in use to clear it. A **Run** button makes the channel's device the Windows default.
+
+## Parts of a strip
+
+* **Name.** Select it to type your own. Press <kbd>Tab</kbd> in an empty name to accept the suggestion and edit it.
+* **Fader.** Drag it, or move the one on your controller.
+* **Meters.** The sound level, left and right, with a line that holds the peak.
+* **Gain.** Scales the whole range of the fader. At 50 %, the fader at the top gives half volume. Drag or scroll to change it, and double-click to reset it.
+* **M.** Mute. The strip gets a red outline.
+* **Padlock.** Locks what the channel controls, so it cannot be changed by accident. The volume still moves.
+* **Cog.** [Channel settings](/docs/channel-settings/): curves, lights and how its buttons act.
+
+The colours for assigned, muted and locked channels are yours to choose in **Settings › General › Mixer colours**.
+
+## Options at the top
+
+**Pickup (avoid volume jumps)** matters for faders without a motor. If you change a volume with the mouse, the fader on the controller is left in the wrong place. With pickup on, it does nothing until it passes the current volume, then takes over. With pickup off, the volume jumps to the fader. Each channel can [override it](/docs/channel-settings/#response).
+
+**Wrap channels onto rows** shows every channel at once in several rows. With it off there is one row that scrolls sideways.
