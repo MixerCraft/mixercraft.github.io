@@ -11,6 +11,7 @@ description: Every setting, tab by tab.
 | **Updates** | Your version, automatic checks, **Check now** and **Check plugins**. See [Updates](/docs/updates/) |
 | **Folders** | Where everything is kept, with a button to open each folder. See [Folders and backup](/docs/folders/) |
 | **Plugins** | Use a different Node.js, and **Import from MIDI Mixer…** |
+| **MIDI controller** | **Use without a MIDI device** hides the warning when no controller is found |
 | **Mixer colours** | Colours for assigned, muted and locked channels. Pick one, or type a hex code or red, green and blue numbers |
 | **Scribble strips** | [Displays above the faders](/docs/scribble-strips/) |
 | **Window and tray** | See below |
