@@ -26,10 +26,6 @@ Not with the same controller. Windows lets only one program use a controller at 
 
 Yes, with a few exceptions. See [MIDI Mixer compatibility](/docs/compatibility/).
 
-## Does it work with MIDIMaster plugins?
-
-No. It runs MIDI Mixer plugins and its own.
-
 ## Can one fader control two apps?
 
 Yes. Tick both in the [channel's list](/docs/mixer/#several-things-on-one-fader).
