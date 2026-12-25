@@ -11,7 +11,7 @@ Open **Settings › General › Appearance**.
 * **Theme.** Choose from the ArtCraft themes.
 * **Follow the ArtCraft suite theme.** Use the theme you chose in another ArtCraft app.
 
-![The mixer in light mode](shot:mixer-light)
+![The appearance settings: mode and theme](shot:settings-appearance)
 
 ## Make a theme
 
