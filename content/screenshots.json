@@ -14,6 +14,8 @@
   { "shot": "plugin-keylights", "alt": "The Key Lights plugin's page", "caption": "The Key Lights plugin." },
   { "shot": "plugin-hue", "alt": "The Philips Hue plugin's Lights page", "caption": "The Philips Hue plugin, with lights, rooms and scenes." },
   { "shot": "plugin-hue-setup", "alt": "Pairing a bridge and making actions for Philips Hue", "caption": "Pairing a Hue Bridge and making your own button actions." },
+  { "shot": "plugin-obs", "alt": "The OBS Studio plugin's Controls page", "caption": "The OBS Studio plugin, with output switches and audio strips." },
+  { "shot": "plugin-menu", "alt": "A plugin's sub-menus in the list of button actions", "caption": "Plugin actions are sorted into sub-menus." },
   { "shot": "osd", "alt": "The on-screen display", "caption": "The on-screen display, at a level and muted." },
   { "shot": "settings-osd", "alt": "On-screen display settings", "caption": "On-screen display settings." },
   { "shot": "settings-diagnostics", "alt": "The Diagnostics tab", "caption": "Diagnostics, with every MIDI message as it arrives." }

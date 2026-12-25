@@ -14,6 +14,7 @@
   "plugin_shots": {
     "com.mixercraft.discord": "plugin-discord-screen",
     "com.mixercraft.keylight": "plugin-keylights",
-    "com.mixercraft.hue": "plugin-hue"
+    "com.mixercraft.hue": "plugin-hue",
+    "com.mixercraft.obs": "plugin-obs"
   }
 }

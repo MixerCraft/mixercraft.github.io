@@ -29,19 +29,19 @@ In MixerCraft, open **Plugins › Discord › Settings**.
 
 With Discord running, press **Activate**. Discord asks for permission: press **Authorize**. You only do this once.
 
-The **Discord** tab says **Connected**, and its switches and sliders are live.
+The **Discord** tab says **Connected**, and its switches and strips are live.
 
 ![The Discord plugin's own page](shot:plugin-discord-screen)
 
 ## 4. Put it on the controller
 
-On the **Mixer** page, the channel list now has a **Discord** section:
+On the **Mixer** page, open a channel's list and choose **Discord**:
 
 * **Input device** is your microphone level. Its mute button mutes you.
 * **Output device** is how loud you hear everyone. Its mute button deafens you.
-* **Discord: (name)** is one person. They are listed while you are in a voice channel with them.
+* **People in voice** holds a fader for each person, listed while you are in a voice channel with them.
 
-On the **Buttons** page, the **Discord** section has mute, deafen, push-to-talk and more. Each button is lit while its setting is on.
+On the **Buttons** page, the **Discord** menu has mute, deafen, push-to-talk and more. Each button is lit while its setting is on.
 
 ## If it does not connect
 

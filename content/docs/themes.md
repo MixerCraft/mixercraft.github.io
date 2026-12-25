@@ -11,8 +11,6 @@ Open **Settings › General › Appearance**.
 * **Theme.** Choose from the ArtCraft themes.
 * **Follow the ArtCraft suite theme.** Use the theme you chose in another ArtCraft app.
 
-![The appearance settings: mode and theme](shot:settings-appearance)
-
 ## Make a theme
 
 1. Open **Create a custom theme**.

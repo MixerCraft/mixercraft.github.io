@@ -6,9 +6,9 @@ description: The usual problems and how to fix them.
 
 Look at the dot at the bottom left of the window.
 
-**Red, or a message that the MIDI input could not be opened.** Another program is using the controller. Windows lets only one use it at a time.
+**Red, or a message that the MIDI input couldn't be opened.** Another program is using the controller. Windows lets only one use it at a time.
 
-![A message that the MIDI input could not be opened, with a Rescan now button](shot:midi-busy)
+![A message that the MIDI input couldn't be opened, with a Rescan now button](shot:midi-busy)
 
 Close MIDI Mixer, your music software or any other MIDI program. MixerCraft connects by itself within a couple of seconds, or press **Rescan now**.
 
@@ -50,6 +50,10 @@ Look at its **Log** tab. Plugins made for a web page instead of Node.js are [not
 
 See [Virtual microphone](/docs/virtual-microphone/#if-something-is-wrong).
 
+## Couldn't reach GitHub
+
+MixerCraft gets updates and the Store's lists from GitHub. This message means it could not connect. Check that the PC is online and that a firewall or antivirus is not blocking MixerCraft, then press **Check now** or **Refresh** again. Everything you have installed keeps working.
+
 ## Windows will not run it
 
 Choose **More info**, then **Run anyway**. See [Install](/docs/install/).
@@ -73,5 +77,7 @@ If it starts that way, one of those three is the cause. Move folders out of `Plu
 * what you did, what you expected and what happened
 * your controller, and your versions of MixerCraft and Windows
 * the log file, `Logs\MixerCraft.log`
+
+Messages on screen are short. The log has the same message followed by **Details**, which is what is needed to find the cause.
 
 Look through the log before posting it. It has the names of your devices and apps in it.

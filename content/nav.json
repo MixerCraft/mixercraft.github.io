@@ -6,5 +6,5 @@
     { "title": "Help", "pages": ["troubleshooting", "faq", "compatibility"] },
     { "title": "Make and share", "pages": ["share-a-profile", "share-a-plugin", "write-a-plugin", "plugin-screens", "build-from-source", "development"] }
   ],
-  "tutorials": ["first-mix", "teach-a-controller", "switch-headphones", "build-a-soundboard", "sounds-in-a-call", "control-discord", "control-key-lights", "move-from-midi-mixer"]
+  "tutorials": ["first-mix", "teach-a-controller", "switch-headphones", "build-a-soundboard", "sounds-in-a-call", "control-discord", "control-key-lights", "control-obs", "move-from-midi-mixer"]
 }

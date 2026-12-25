@@ -8,7 +8,7 @@ Each strip on the **Mixer** page is a channel. Channels come from the loaded [pr
 
 ## Choose what a channel controls
 
-Select the box at the top of a strip. The list has these sections:
+Select the box at the top of a strip. **Plugins** are at the top of the list, then these sections:
 
 | Section | What is in it |
 |---|---|
@@ -17,7 +17,8 @@ Select the box at the top of a strip. The list has these sections:
 | **Apps playing sound** | Every app that has played a sound |
 | **Inputs** and **Outputs** | Your microphones, speakers and headphones |
 | **Not available now** | Things you chose that are not running or not connected |
-| A plugin's name | Faders that a running plugin offers |
+
+Select a plugin to see the faders it offers, sorted into [sub-menus](/docs/plugins/#sub-menus) where there are many.
 
 Type in the search box to shorten the list. An app stays on its channel when you close it and works again the next time it plays sound. Choosing a device also makes it the Windows default.
 
