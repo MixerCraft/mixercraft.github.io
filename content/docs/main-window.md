@@ -23,6 +23,7 @@ The back and forward buttons on a mouse move between the pages you have visited.
 |---|---|
 | Green, **MIDI** | The controller is connected |
 | Amber, **no MIDI** | The controller was not found, or none is chosen |
+| Grey, **MIDI off** | No controller was found and you chose **Use without MIDI** |
 | Red, **MIDI error** | The controller was found but could not be opened, usually because another program has it |
 
 The light glows as messages arrive.

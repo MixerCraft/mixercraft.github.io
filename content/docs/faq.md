@@ -16,7 +16,9 @@ If Windows sees it as a MIDI device, yes. {{controllers}} controllers have a [re
 
 ## Can I use it without a controller?
 
-The on-screen mixer works with a mouse, but it is made for a controller.
+MixerCraft is made for a controller, but the mixer and plugins also work on screen with a mouse. On the warning at the top of the **Mixer** page, press **Use without MIDI**.
+
+Without a controller some things are limited. You cannot record, or use press gestures such as hold and double press, and there are no button lights, motor faders or on-screen volume bar. **Test** on the **Buttons** page still does most actions.
 
 ## Can I use it at the same time as MIDI Mixer?
 
