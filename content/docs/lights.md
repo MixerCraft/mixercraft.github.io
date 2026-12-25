@@ -23,6 +23,7 @@ A channel or button that says **Profile default** follows the profile. Anything 
 | Ring, LED bar or motor fader | The volume |
 | Meter | The sound level |
 | Mute button | Lit while muted |
+| Mute button on a [light channel](/docs/mixer/#light-channels) | Lit while the light is on |
 | Assign button | Lit while the channel has something assigned |
 | Run button | Lit while running |
 | Other buttons | Lit while the button has an action |

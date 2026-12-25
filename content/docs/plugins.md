@@ -31,6 +31,10 @@ Its faders are then in the channel list on the [Mixer](/docs/mixer/) page, under
 
 The line under the name shows the memory and processor it uses and how long it has been running.
 
+## Delete
+
+Press **Deactivate**, then **Delete…**. The button is greyed out while the plugin is active. Deleting removes the plugin and keeps its settings, so they are there if you install it again.
+
 ## Update
 
 When a newer version is in the store, MixerCraft offers it at start-up. **Update** installs it, and **Skip** stops asking about that version. **Check for updates** on the Plugins page looks straight away.

@@ -35,11 +35,21 @@ If your profile has **Assign** buttons, bring an app to the front and press the 
 * **Fader.** Drag it, or move the one on your controller.
 * **Meters.** The sound level, left and right, with a line that holds the peak.
 * **Gain.** Scales the whole range of the fader. At 50 %, the fader at the top gives half volume. Drag or scroll to change it, and double-click to reset it.
-* **M.** Mute. The strip gets a red outline.
+* **Speaker.** Mute. While muted the speaker is crossed out and the strip gets a red outline.
 * **Padlock.** Locks what the channel controls, so it cannot be changed by accident. The volume still moves.
 * **Cog.** [Channel settings](/docs/channel-settings/): curves, lights and how its buttons act.
 
 The colours for assigned, muted and locked channels are yours to choose in **Settings › General › Mixer colours**.
+
+## Light channels
+
+A channel that controls a light from a plugin, such as [Philips Hue or Key Lights](/plugins/), looks different:
+
+* The slider sets brightness and sits in the middle of the strip. There is no meter or gain.
+* **Temp**, **Hue** and **Sat** knobs set the colour. A light has only the knobs it supports.
+* The bulb switches the light. It is lit when the light is on, and the strip reads **Off** when it is not.
+
+To turn these from your controller, see [Groups](/docs/profiles/).
 
 ## Options at the top
 
