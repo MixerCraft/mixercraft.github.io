@@ -6,6 +6,8 @@ The **Buttons** page lists every button that the profile does not use for mute, 
 
 ![The Buttons page](shot:buttons)
 
+To change the order of the list, press **Edit order**, then drag a button by its dots or move it with the arrows. Press **Done** when you are finished. **Reset order** goes back to the order the profile lists them in. Each profile keeps its own order.
+
 Press **Edit** beside a button to open it. At the top you can give it a name of your own, and the cog opens its [button settings](#button-settings). **‹ All buttons** goes back to the list.
 
 ## Steps
@@ -20,32 +22,32 @@ Press **+ Add step**, pick a kind of step on the left, then what it should do. *
 
 | Kind | Steps |
 |---|---|
-| **Mute** | Mute or unmute an app, a device, the master volume, the app in use, or a plugin's channel |
-| **Dim screen** | Dim a monitor, or restore it |
+| **Mute** | Mute or unmute an app, a device, the master volume or the app in use |
 | **Set volume** | Put any of those at a level you choose |
-| **Solo** | Mute the others, so that only one app, device or channel is heard |
+| **Solo** | Mute the others, so that only one app or device is heard |
+| **Screens** | Dim and restore a monitor, or set its brightness |
 | **Media and system** | Play / Pause, Stop, Next track, Previous track, System volume up and down, System mute |
 | **Switch speakers**, **Switch microphone** | Make one device the Windows default, or take turns between several |
 | **Soundboard** | [Play a sound](/docs/soundboard/), [record](/docs/recording/), stop all sounds |
 | **Other** | Run a file or program, send a key combination |
-| **Plugins** | Each running plugin's own actions, listed under its name |
+| **Plugins** | Everything from each running plugin, listed under its name: its own actions, then **Mute**, **Solo**, **Set volume** or **Set level** for its channels, where each makes sense |
 | **Profiles** | Switch to another profile |
 | **Switch to window** | Bring a running program to the front |
 | **Wait** | Pause before the next step |
 
 On each step, **Change** picks something else, the arrows move it earlier or later, and the cross removes it. **Test** does that step straight away, and **Test all** runs the whole list, without the controller.
 
-A button holds one step of most kinds, such as one media key, one output device and one action from each plugin. **Mute**, **Set volume**, **Switch to window**, **Wait** and sounds can be used as often as you like. To do two things in the same plugin, such as changing scene and starting a recording, give them different [ways to press](#ways-to-press).
+A button holds one step of most kinds, such as one media key, and one output device. **Mute**, **Set volume**, **Set level**, **Switch to window**, **Wait**, plugin actions and sounds can be used as often as you like. To turn more lights off while one is soloed, add an **On / off** step for each. The next press switches them back.
 
 ### Mute and set volume
 
 A **Mute** step can **Mute / unmute**, only **Mute** or only **Unmute**. A **Set volume** step has a slider for the level. Neither needs a fader, so a spare button can mute your microphone or turn your music down.
 
-For monitors, **Set volume** has a **Monitor brightness** section, and **Dim screen** can **Dim / restore**, only **Dim** or only **Restore**.
+For monitors, **Screens** has **Set brightness**, and **Dim and restore**, which can **Dim / restore**, only **Dim** or only **Restore**. With more than one monitor it also has **Solo**, which dims the others.
 
 ### Solo
 
-The first press mutes the others of the same kind: other apps for an app, other speakers for a speaker, other microphones for a microphone, or a plugin's other channels in the same group. The next press puts them back, leaving muted anything that was muted before. Virtual cables are never muted. Switching profile or quitting MixerCraft also ends a solo.
+The first press mutes the others of the same kind: other apps for an app, other speakers for a speaker, other microphones for a microphone, or a plugin's other channels in the same group. Soloing a light, room or zone turns the other ones off. The next press puts them back, leaving muted anything that was muted before. Virtual cables are never muted. Switching profile or quitting MixerCraft also ends a solo.
 
 ### Switch to window
 
