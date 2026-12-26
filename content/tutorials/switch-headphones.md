@@ -10,13 +10,13 @@ Open **Buttons**. It lists every button on your controller that no channel uses.
 
 ## 2. Choose the action
 
-Select the box beside it. Under **Output devices**, choose **Cycle default output device**.
+Press **Edit** beside it, then **+ Add step**. Under **Output devices**, choose **Cycle default output device**.
 
 ![The Buttons page. The second button cycles through two devices](shot:buttons "Media Stop switches between two output devices.")
 
 ## 3. Tick your devices
 
-In the second box, tick your speakers and your headphones. With none ticked, it goes through every output that Windows has, including monitors you never listen to.
+In the list that opens, tick your speakers and your headphones. With none ticked, it goes through every output that Windows has, including monitors you never listen to.
 
 ## 4. Try it
 
@@ -25,5 +25,5 @@ Press **Test**, or the button. Windows moves the sound straight away. Some apps 
 ## Take it further
 
 * **A button for each device.** Choose the device itself instead, and the button always goes to that one.
-* **Microphones too.** Press **+ Add another action** and choose **Cycle default input device**. One press then swaps both.
-* **On a hold.** Press **+ Add gesture**, choose **Hold** and put the action there, so that it never happens by accident.
+* **Microphones too.** Press **+ Add step** and choose **Cycle default input device**. One press then swaps both.
+* **On a hold.** Press **+ Add gesture**, choose **Hold** and put the step there, so that it never happens by accident.

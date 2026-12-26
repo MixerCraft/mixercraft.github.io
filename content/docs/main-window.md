@@ -32,6 +32,12 @@ The light glows as messages arrive.
 
 On the left it shows the loaded profile, the MIDI input, the audio system, how many apps have sound and the last MIDI message. The version of MixerCraft is on the right.
 
+## About
+
+Select the version number to see the version and release date, with links to report a problem, to this website and to our [Discord]({{discord}}). Close it with the cross, or by clicking outside it.
+
+![The About panel](shot:about)
+
 ## The tray
 
 With one of the tray options on, closing or minimising the window hides it in the system tray, where MixerCraft keeps working. Right-click the tray icon for **Open**, **Restart** and **Quit**.

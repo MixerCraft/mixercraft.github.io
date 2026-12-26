@@ -6,8 +6,8 @@ shot: sound
 ---
 ## 1. Put a sound on a pad
 
-1. Open **Buttons** and find the pad.
-2. Choose the action **Play a sound…**, then press **Choose sound…**.
+1. Open **Buttons**, find the pad and press **Edit**.
+2. Press **+ Add step**, choose **Play a sound…**, then press **Choose sound…**.
 3. Press **Pick sound** and choose a file.
 
 ## 2. Trim it
@@ -27,7 +27,7 @@ Press **Save**.
 ## 3. Record your own on the same pad
 
 1. On the same button, press **+ Add gesture** and choose **Hold**.
-2. Choose the action **Record**.
+2. Press **+ Add step** and choose **Record**.
 3. Type a name in **Save as**, such as *Quote*, and choose what to record: your microphone, everything a speaker plays, or one app.
 
 ![The hold gesture records while the button is down](shot:crop-buttons)
@@ -42,7 +42,7 @@ Each new recording with the same name replaces the last.
 
 ## 5. Add a stop button
 
-Give another pad the action **Stop all sounds**. You will be glad of it.
+Give another pad the step **Stop all sounds**. You will be glad of it.
 
 ## Next
 

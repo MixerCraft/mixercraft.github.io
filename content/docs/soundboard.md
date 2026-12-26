@@ -2,7 +2,7 @@
 title: Soundboard
 description: Play sounds from buttons: trim, speed, volume, loop and where they play.
 ---
-1. On the [Buttons](/docs/buttons/) page, choose the action **Play a sound…**.
+1. On the [Buttons](/docs/buttons/) page, add a step and choose **Play a sound…**.
 2. Press **Choose sound…**.
 3. Press **Pick sound** and choose a file. WAV, MP3, FLAC, OGG and M4A work.
 4. Press **Save**.

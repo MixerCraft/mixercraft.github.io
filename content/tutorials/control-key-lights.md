@@ -30,8 +30,8 @@ On the **Mixer** page, open a channel's list, choose **Key Lights**, then the li
 
 ## 4. Put on and off on a button
 
-On the **Buttons** page, open **Key Lights**, then the light or **All lights**, and choose the action that toggles it. For the up and down actions, type how far to go in **Change by**.
+On the **Buttons** page, press **Edit** beside a button, then **+ Add step**. Pick **Key Lights** and choose the action that toggles the light or all lights. For the up and down actions, type how far to go in **Change by**.
 
 ## An idea: one button to go live
 
-Press **+ Add another action** to turn the lights on, start your streaming program and unmute your microphone with one press.
+Add one step to turn the lights on, one to start your streaming program and a **Mute** step set to **Unmute** for your microphone. One press does all three.

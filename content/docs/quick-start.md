@@ -32,7 +32,7 @@ Move the first fader. The app's volume follows it.
 
 ## 5. Use a spare button
 
-Open **Buttons**. Every button that no channel uses is listed. Choose an action such as **Media: Play / Pause** and press the button on the controller.
+Open **Buttons**. Every button that no channel uses is listed. Press **Edit** beside one, then **+ Add step**, choose an action such as **Media: Play / Pause** and press the button on the controller.
 
 ## Next
 

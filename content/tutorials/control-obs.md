@@ -28,9 +28,9 @@ The **Controls** tab has the same sources as strips, with switches for the strea
 
 ## 4. Put scenes on buttons
 
-On the **Buttons** page, open **OBS Studio** and then **Scenes**, and choose a scene for each button. The button for the live scene is lit.
+On the **Buttons** page, press **Edit** beside a button, then **+ Add step**. Pick **OBS Studio** and choose a scene. Do the same for each button. The button for the live scene is lit.
 
-**Streaming**, **Recording**, **Replay buffer**, **Show or hide source** and **Filters** have menus of their own.
+**Streaming**, **Recording**, **Replay buffer**, **Show or hide source** and **Filters** have their own headings in the same list.
 
 ![The OBS Studio menus on a button](shot:plugin-menu)
 

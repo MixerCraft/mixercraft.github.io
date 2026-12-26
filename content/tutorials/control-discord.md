@@ -41,7 +41,7 @@ On the **Mixer** page, open a channel's list and choose **Discord**:
 * **Output device** is how loud you hear everyone. Its mute button deafens you.
 * **People in voice** holds a fader for each person, listed while you are in a voice channel with them.
 
-On the **Buttons** page, the **Discord** menu has mute, deafen, push-to-talk and more. Each button is lit while its setting is on.
+On the **Buttons** page, the **Discord** kind of step has mute, deafen, push-to-talk and more. Each button is lit while its setting is on.
 
 ## If it does not connect
 

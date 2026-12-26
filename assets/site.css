@@ -51,6 +51,8 @@ code, pre, kbd { font-family: "Plex Mono", Consolas, monospace; font-size: .9em;
 .btn.small { padding: .4em .9em; font-size: .97rem; }
 .btn.kofi { background: var(--amber); color: #2a1c00; }
 .btn.kofi:hover { background: #ffd27d; }
+.btn.discord { background: #5865f2; color: #fff; }
+.btn.discord:hover { background: #4752c4; }
 .btn svg, .icon-btn svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .actions { display: flex; flex-wrap: wrap; gap: .8rem; }
 

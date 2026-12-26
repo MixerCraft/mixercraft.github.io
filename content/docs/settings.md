@@ -9,6 +9,7 @@ description: Every setting, tab by tab.
 | Section | What is there |
 |---|---|
 | **Updates** | Your version, automatic checks, **Check now** and **Check plugins**. See [Updates](/docs/updates/) |
+| **Shortcut** | **Add to Start menu**, and **Remove from Start menu** once it is there |
 | **Folders** | Where everything is kept, with a button to open each folder. See [Folders and backup](/docs/folders/) |
 | **Plugins** | Use a different Node.js, and **Import from MIDI Mixer…** |
 | **MIDI controller** | **Use without a MIDI device** hides the warning when no controller is found |

@@ -72,7 +72,9 @@ If it starts that way, one of those three is the cause. Move folders out of `Plu
 
 ## Report a problem
 
-[Open an issue on GitHub]({{app}}/issues) and include:
+Not sure it is a fault? Ask on our [Discord]({{discord}}) first.
+
+[Fill in the problem form on GitHub]({{app}}/issues/new?template=bug_report.yml) and include:
 
 * what you did, what you expected and what happened
 * your controller, and your versions of MixerCraft and Windows

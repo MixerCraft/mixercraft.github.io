@@ -621,7 +621,7 @@ def main():
     site.values = {
         "version": version, "date": nice_date(date), "github": GITHUB, "app": f"{GITHUB}/{APP}",
         "zip": f"{GITHUB}/{APP}/releases/download/v{version}/{file}", "zipname": file,
-        "kofi": CONFIG["kofi"], "year": datetime.date.today().year, "controllers": len(gear), "plugins": len(addons),
+        "kofi": CONFIG["kofi"], "discord": CONFIG["discord"], "year": datetime.date.today().year, "controllers": len(gear), "plugins": len(addons),
         "stamp": f"{int(datetime.datetime.now().timestamp()):x}", "site_repo": f"{GITHUB}/{CONFIG['repo']}",
     }
     entries = changelog(sources / APP, released)

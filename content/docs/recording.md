@@ -2,7 +2,7 @@
 title: Recording
 description: Record a microphone, a speaker or one app with a button on your controller.
 ---
-Choose the action **Record** on the [Buttons](/docs/buttons/) page.
+On the [Buttons](/docs/buttons/) page, add a step and choose **Record**, under **Soundboard**.
 
 ![A hold gesture set to record from the microphone](shot:crop-buttons)
 

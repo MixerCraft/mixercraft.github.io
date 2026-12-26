@@ -16,6 +16,7 @@ Select the box at the top of a strip. **Plugins** are at the top of the list, th
 | **Virtual cables** | Inputs and outputs of virtual audio drivers, if you have any |
 | **Apps playing sound** | Every app that has played a sound |
 | **Inputs** and **Outputs** | Your microphones, speakers and headphones |
+| **Monitor brightness** | Monitors whose brightness can be set from the computer |
 | **Not available now** | Things you chose that are not running or not connected |
 
 Select a plugin to see the faders it offers, sorted into [sub-menus](/docs/plugins/#sub-menus) where there are many.
@@ -41,6 +42,12 @@ If your profile has **Assign** buttons, bring an app to the front and press the 
 * **Cog.** [Channel settings](/docs/channel-settings/): curves, lights and how its buttons act.
 
 The colours for assigned, muted and locked channels are yours to choose in **Settings › General › Mixer colours**.
+
+## Monitor brightness
+
+A fader can set the brightness of a desktop monitor. The strip's speaker button turns the screen right down, and puts it back when you press it again.
+
+The monitor must support **DDC/CI**. If it is not listed, look for that setting in the monitor's own menu and switch it on. Docks and adapters sometimes block it, and laptop screens use something else. If you change the brightness with the monitor's own buttons, the fader may not notice until MixerCraft next looks at the monitor.
 
 ## Light channels
 

@@ -46,4 +46,12 @@ The program is not code-signed, so Windows does not know who made it. You can re
 
 ## How do I ask for a feature?
 
-[Open an issue on GitHub]({{app}}/issues).
+Suggest it on our [Discord]({{discord}}), or [open an issue on GitHub]({{app}}/issues).
+
+## Where can I get help?
+
+Join our [Discord]({{discord}}) to ask questions and share your setup.
+
+## Can a fader change my monitor's brightness?
+
+Yes, if your monitor supports DDC/CI, which most desktop monitors do. Choose it under **Monitor brightness** on the **Mixer** page. Laptop screens are not listed. See [Monitor brightness](/docs/mixer/#monitor-brightness).
