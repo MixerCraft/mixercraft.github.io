@@ -12,7 +12,7 @@ Open **Store › Plugins**, find **Key Lights** and press **Install**, then **Op
 
 ## 2. Find your lights
 
-Press **Activate**. Lights on the same network are found by themselves and appear on the **Lights** tab.
+Press **Turn on**. Lights on the same network are found by themselves and appear on the **Lights** tab.
 
 If Windows asks whether to let Node.js use your network, allow it on private networks. Node.js is what runs the plugin.
 

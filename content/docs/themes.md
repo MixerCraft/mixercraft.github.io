@@ -21,5 +21,5 @@ The light and dark versions and all the other colours are worked out from those 
 
 ## Other colours
 
-* Assigned, muted and locked channels: **Mixer colours**, on the same page.
+* Active, muted, locked and soloed channels: **Mixer colours**, on the same page.
 * The bar on the screen: [On-screen display](/docs/on-screen-display/).

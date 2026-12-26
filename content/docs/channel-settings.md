@@ -10,23 +10,23 @@ Select the cog on a strip. There is a tab for the fader and one for each button 
 
 ## Curve
 
-The curve turns the travel of the fader into volume.
+The curve is how the volume changes as you move the fader.
 
 | Curve | How it feels |
 |---|---|
-| **Linear** | Equal movements make equal changes |
-| **Exponential** | Fine control at low volume, faster near the top |
-| **Logarithmic** | Rises quickly, then fine control near the top |
-| **S-curve** | Gentle at both ends, steeper in the middle |
-| **Custom** | Your own |
+| **Even** | Equal movements make equal changes |
+| **Fine when quiet** | Small steps at low volume, faster near the top |
+| **Fine when loud** | Rises quickly, then small steps near the top |
+| **Gentle ends** | Gentle at both ends, steeper in the middle |
+| **Your own** | A shape you draw |
 
-For a custom curve, drag a dot to move it, double-click the line to add one and right-click a dot to remove it.
+To draw your own, drag a dot to move it, double-click the line to add one and right-click a dot to remove it.
 
-## Response
+## Behaviour
 
-* **Invert** makes pushing the fader up lower the volume.
-* **Volume at the bottom of the fader** and **Volume at the top of the fader** limit the range. Set the top to 60 % and the channel can never go louder than that.
-* **Pickup** can be **As set in Settings**, which follows the **Pickup** box on the Mixer page, or always on or off for this channel.
+* **Reverse the fader** makes pushing it up quieter.
+* The sliders for the volume at the bottom and at the top of the fader limit the range. Set the top to 60 % and the channel can never go louder than that.
+* **Avoid volume jumps** can be **Same as the Mixer page**, or always on or off for this channel.
 
 ## Lights, rings and meters
 
@@ -41,15 +41,17 @@ Choose what the lights your profile already gives this channel show.
 | **Audio level** | The live sound, like a VU meter |
 | **Always on**, **Off** | A steady light, or none |
 
-**Invert** makes the light full when the level is low.
+**Reverse** makes the light full when the level is low.
 
-## Outputs
+## More lights
 
-**Send the fader's position to a different address** replaces the profile's motor fader or ring output for this channel.
+**Show the fader's position somewhere else on the controller** replaces the profile's motor fader or ring for this channel.
 
-**Add an output** sends the channel to up to eight more lights or displays. Each can follow the value, react to audio or stay on. Set the address by hand, or press **Learn** and move or press the control it belongs to. **Dark sends** and **Full sends** are the values sent at the bottom and the top.
+**+ Add a light** sends the channel to up to eight more lights or displays. Each can follow the value, react to sound or stay on. Set the address by hand, or press **Detect** and move or press the control it belongs to. **Value when off** and **Value when full** are what is sent at the bottom and the top.
 
 ## Button tabs
+
+A monitor channel's button is called **Dim button**, and a light's **On/off button**.
 
 ![The Mute button tab of a channel's settings](shot:channel-button)
 
@@ -75,6 +77,6 @@ Choose what the lights your profile already gives this channel show.
 | **While pressed** | Only while you hold the button |
 | **Always on** | Always |
 
-**Send the light to a different address** is for controllers that light a button with a different note or controller number from the one the button sends.
+**Use a different light on the controller** is for controllers that light a button with a different note or controller number from the one the button sends.
 
 The cog on the [Buttons](/docs/buttons/) page has the same choices.

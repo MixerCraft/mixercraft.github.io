@@ -18,7 +18,7 @@ A plugin can add faders to the mixer, actions to the Buttons page, and pages of 
 
 ## Use
 
-Select the plugin and press **Activate**. It starts again by itself the next time you open MixerCraft. **Deactivate** stops it.
+Select the plugin and press **Turn on**. It starts again by itself the next time you open MixerCraft. **Turn off** stops it.
 
 The tabs are:
 
@@ -42,7 +42,7 @@ Select a plugin in either list to open it. A plugin with a lot to offer sorts it
 
 ## Strips on a plugin's page
 
-Where a plugin's page has levels, such as audio sources or lights, they are strips like those on the Mixer page. Audio strips have a meter and a mute button. Light strips have **Temp**, **Hue** and **Sat** knobs where the light supports them, and a bulb to switch it on and off.
+Where a plugin's page has levels, such as audio sources or lights, they are strips like those on the Mixer page. Audio strips have a meter, mute and Solo, and the same light along the top. A plugin can leave out the parts that make no sense for one of its channels. Light strips have **Temp**, **Hue** and **Sat** knobs where the light supports them, and a bulb to switch it on and off.
 
 ![The OBS Studio plugin's Controls page](shot:plugin-obs)
 
@@ -50,7 +50,7 @@ The line under the name shows the memory and processor it uses and how long it h
 
 ## Delete
 
-Press **Deactivate**, then **Delete…**. The button is greyed out while the plugin is active. Deleting removes the plugin and keeps its settings, so they are there if you install it again.
+Press **Turn off**, then **Delete…**. The button is greyed out while the plugin is on. Deleting removes the plugin and keeps its settings, so they are there if you install it again.
 
 ## Update
 

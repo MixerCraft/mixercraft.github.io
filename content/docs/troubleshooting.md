@@ -14,10 +14,10 @@ Close MIDI Mixer, your music software or any other MIDI program. MixerCraft conn
 
 **Amber.** The controller was not found. Check the cable, then choose the port yourself with **Input** on the [Profiles](/docs/profiles/) page.
 
-**Green, but nothing moves.** Open **Settings › Diagnostics** and move a control.
+**Green, but nothing moves.** Open **Settings › Troubleshooting** and move a control.
 
 * *Nothing appears.* The controller is not sending. Check its mode and that the right port is chosen.
-* *It says **unmapped**.* The profile expects a different address. The controller is probably in another mode; the X-TOUCH MINI, for example, has Standard and Mackie Control modes. Change the mode, or use [Learn](/docs/profiles/#controls) to set the control again.
+* *It says **unmapped**.* The profile expects a different address. The controller is probably in another mode; the X-TOUCH MINI, for example, has Standard and Mackie Control modes. Change the mode, or use [Detect](/docs/profiles/#controls) to set the control again.
 * *It names a control.* The control works, so check what its channel is assigned to.
 
 ## The lights do not work
@@ -32,15 +32,15 @@ Apps appear once they have played a sound. Play something in it, then open the l
 
 ## The volume jumps when I touch a fader
 
-Switch on **Pickup** on the Mixer page. See [Options at the top](/docs/mixer/#options-at-the-top).
+Switch on **Avoid volume jumps** on the Mixer page. See [Options at the top](/docs/mixer/#options-at-the-top).
 
 ## The fader moves but the volume does not
 
-With **Pickup** on, the fader has to pass the current volume first. Move it through its whole travel once.
+With **Avoid volume jumps** on, the fader has to reach the current volume first. Move it through its whole travel once.
 
 ## A double press counts as two single ones
 
-Raise **Presses count together when within** on the [Buttons](/docs/buttons/#gestures) page. If a single press feels slow, lower it.
+Raise **Double presses must be within** on the [Buttons](/docs/buttons/#ways-to-press) page. If a single press feels slow, lower it.
 
 ## A plugin does not start
 

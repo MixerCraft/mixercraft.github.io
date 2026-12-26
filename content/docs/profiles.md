@@ -30,7 +30,7 @@ What each channel controls, as a list. It is the same choice as on the [Mixer](/
 
 A group is a channel. It joins controls to jobs:
 
-| Job | Controls | Indicators |
+| Job | Controls | Lights |
 |---|---|---|
 | **Volume** | The fader or knob | Motor fader, ring or LED bar |
 | **Gain** | A second fader or knob for the channel's gain | None |
@@ -42,24 +42,24 @@ A group is a channel. It joins controls to jobs:
 
 **Volume** is the fader. On a controller with a knob above each fader, put the knob on **Gain**. If the same channel is used for a light, list that knob under **Temperature** as well: MixerCraft uses whichever job suits what the channel controls.
 
-A button marked **(auto)** in the indicator list lights itself. Buttons that are in no group appear on the [Buttons](/docs/buttons/) page.
+A button marked **(auto)** in the lights list lights itself. Buttons that are in no group appear on the [Buttons](/docs/buttons/) page.
 
 ## Controls
 
 ![The Controls tab, showing a knob's MIDI address](shot:profile-controls)
 
-Each thing on the controller is a **Fader** (sliders and knobs), a **Button** or an **Indicator** (a light or display with no control of its own).
+Each thing on the controller is a **Fader** (sliders and knobs), a **Button** or a **Light** (a light or display with no control of its own).
 
-Press **Learn entire control**, then move the control. MixerCraft fills in its channel, command and number.
+Press **Detect the whole control**, then move the control. MixerCraft fills in its channel, command and number.
 
 | Setting | For |
 |---|---|
-| **Infinite rotary** | Knobs that turn without end. **Down value** and **Up value** are what one click sends in each direction, and **Steps** is how many clicks cover the full range |
+| **Endless knob** | Knobs that turn without end. **Value when turned left** and **right** are what one click sends, and **Clicks from bottom to top** is how many cover the full range |
 | **Minimum** and **Maximum** | The lowest and highest values a fader sends |
-| **Push value** | What a button sends when pressed |
-| **Automatic indicator** | The button lights its own LED. The values are what turns it off and on |
+| **Value when pressed** | What a button sends when pressed |
+| **The button has its own light** | The button lights its own LED. The values are what turns it off and on |
 
-Not sure what a control sends? **Settings › Diagnostics** shows every message. See [Teach MixerCraft your controller](/tutorials/teach-a-controller/).
+Not sure what a control sends? **Settings › Troubleshooting** shows every message. See [Teach MixerCraft your controller](/tutorials/teach-a-controller/).
 
 ## Lights
 

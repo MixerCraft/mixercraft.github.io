@@ -18,7 +18,7 @@ This works with controllers that use the Mackie Control protocol: Behringer X-To
 
 * **Controller.** **Main unit**, or **Extender (second unit)**.
 * **Strips.** How many displays it has.
-* **Colour the strips.** For X-Touch and X-Touch Extender. The colours come from **Mixer colours**.
+* **Colour the strips.** For X-Touch and X-Touch Extender. Each strip can have a colour of its own, such as red or cyan, which it keeps whatever the channel is doing. **Same as Active Channel** follows the colour in **Mixer colours**.
 * **Show the volume on the second line.**
 
 **Use the detected settings** goes back to what MixerCraft worked out from the profile's name. The choices are kept separately for each profile.

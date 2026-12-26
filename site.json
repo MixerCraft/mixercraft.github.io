@@ -9,7 +9,7 @@
     "Controller settings (the cog on each channel and button)": "channel",
     "Buttons": "buttons",
     "Soundboard and recording": "sound",
-    "On screen and on the desk": "mixer-light",
+    "On screen and on the desk": "osd",
     "Everything else": "store-profiles"
   },
   "plugin_shots": {

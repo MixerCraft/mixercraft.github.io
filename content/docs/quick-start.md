@@ -38,4 +38,4 @@ Open **Buttons**. Every button that no channel uses is listed. Press **Edit** be
 
 * [Put your game, music and chat on separate faders](/tutorials/first-mix/)
 * [Everything a channel can do](/docs/mixer/)
-* [Gestures: several jobs for one button](/docs/buttons/#gestures)
+* [Ways to press: several jobs for one button](/docs/buttons/#ways-to-press)

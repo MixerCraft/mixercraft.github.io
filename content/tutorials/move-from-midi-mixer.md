@@ -20,7 +20,7 @@ If you made your own in MIDI Mixer, export it there. Then press **Import…** in
 
 Open **Settings › General** and press **Import from MIDI Mixer…**. Choose the plugins to copy. MIDI Mixer's own folder is not changed.
 
-Open each one on the **Plugins** page, fill in its settings again and press **Activate**.
+Open each one on the **Plugins** page, fill in its settings again and press **Turn on**.
 
 ## 4. Assign your channels and buttons
 
@@ -30,7 +30,7 @@ What each fader controls is not part of a profile, so choose it again on the **M
 
 ## 5. Look at what is new to you
 
-* [Gestures](/docs/buttons/#gestures): press twice, hold and more, each with its own actions
+* [Ways to press](/docs/buttons/#ways-to-press): press twice, hold and more, each with its own actions
 * [Soundboard](/docs/soundboard/) and [recording](/docs/recording/)
 * [Fader curves and light settings](/docs/channel-settings/) for each channel
 * [Names on scribble strips](/docs/scribble-strips/)

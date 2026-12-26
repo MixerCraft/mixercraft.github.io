@@ -4,7 +4,7 @@ description: Record a microphone, a speaker or one app with a button on your con
 ---
 On the [Buttons](/docs/buttons/) page, add a step and choose **Record**, under **Soundboard**.
 
-![A hold gesture set to record from the microphone](shot:crop-buttons)
+![A hold set to record from the microphone](shot:crop-buttons)
 
 ## What to record
 
@@ -18,10 +18,10 @@ Recording starts from the moment you press. It does not include anything from be
 
 ## Start and stop
 
-It depends on the [gesture](/docs/buttons/#gestures):
+It depends on [how the button is pressed](/docs/buttons/#ways-to-press):
 
-* On a **hold** gesture it records while you hold, and stops when you let go.
-* On a **press** gesture, press to start and press again to stop.
+* On a **Hold** it records while you hold, and stops when you let go.
+* On a **press**, press to start and press again to stop.
 
 ## Where it goes
 

@@ -34,7 +34,7 @@ Open the channel's cog. Under **Lights, rings and meters**, set **Volume lights*
 
 ## Lights that are not in the profile
 
-Use **Add an output** in the [channel settings](/docs/channel-settings/#outputs), or add an **Indicator** to the [profile](/docs/profiles/#controls) and choose it in a group.
+Use **+ Add a light** in the [channel settings](/docs/channel-settings/#more-lights), or add a **Light** to the [profile](/docs/profiles/#controls) and choose it in a group.
 
 ## Small displays
 

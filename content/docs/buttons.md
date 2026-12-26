@@ -1,5 +1,5 @@
 ---
-title: Buttons and gestures
+title: Buttons
 description: Give spare buttons actions, and make one button do several things.
 ---
 The **Buttons** page lists every button that the profile does not use for mute, assign or run, with what each one does.
@@ -20,11 +20,12 @@ Press **+ Add step**, pick a kind of step on the left, then what it should do. *
 
 | Kind | Steps |
 |---|---|
-| **Mute** | Mute or unmute an app, a device, the master volume, the app in front, or a plugin's channel |
+| **Mute** | Mute or unmute an app, a device, the master volume, the app in use, or a plugin's channel |
+| **Dim screen** | Dim a monitor, or restore it |
 | **Set volume** | Put any of those at a level you choose |
 | **Solo** | Mute the others, so that only one app, device or channel is heard |
 | **Media and system** | Play / Pause, Stop, Next track, Previous track, System volume up and down, System mute |
-| **Output devices**, **Input devices** | Make one device the Windows default, or cycle through several |
+| **Switch speakers**, **Switch microphone** | Make one device the Windows default, or take turns between several |
 | **Soundboard** | [Play a sound](/docs/soundboard/), [record](/docs/recording/), stop all sounds |
 | **Other** | Run a file or program, send a key combination |
 | **Plugins** | Each running plugin's own actions, listed under its name |
@@ -34,13 +35,13 @@ Press **+ Add step**, pick a kind of step on the left, then what it should do. *
 
 On each step, **Change** picks something else, the arrows move it earlier or later, and the cross removes it. **Test** does that step straight away, and **Test all** runs the whole list, without the controller.
 
-A button holds one step of most kinds, such as one media key, one output device and one action from each plugin. **Mute**, **Set volume**, **Switch to window**, **Wait** and sounds can be used as often as you like. To do two things in the same plugin, such as changing scene and starting a recording, give them different [gestures](#gestures).
+A button holds one step of most kinds, such as one media key, one output device and one action from each plugin. **Mute**, **Set volume**, **Switch to window**, **Wait** and sounds can be used as often as you like. To do two things in the same plugin, such as changing scene and starting a recording, give them different [ways to press](#ways-to-press).
 
 ### Mute and set volume
 
 A **Mute** step can **Mute / unmute**, only **Mute** or only **Unmute**. A **Set volume** step has a slider for the level. Neither needs a fader, so a spare button can mute your microphone or turn your music down.
 
-**Monitor brightness** is listed with these too: a **Set volume** step on a monitor sets its brightness, and a **Mute** step turns it down or back up.
+For monitors, **Set volume** has a **Monitor brightness** section, and **Dim screen** can **Dim / restore**, only **Dim** or only **Restore**.
 
 ### Solo
 
@@ -54,19 +55,19 @@ Choose a program from those that have a window open. The button brings it to the
 
 **Pause for** sets how long, up to 60 seconds. For example, mute your music, wait 30 seconds, then unmute it. Pressing the button again starts its list from the top.
 
-On a **While held** sound or a **Hold** gesture, steps still waiting when you let go do not leave anything running: a sound plays through once.
+On a **While held** sound or a **Hold** press, steps still waiting when you let go do not leave anything running: a sound plays through once.
 
 ### Switch profile
 
 The button loads the other profile, with that profile's channels and buttons. To come back, give a button in the other profile its own **Profiles** step.
 
-### Cycle through devices
+### Take turns between devices
 
-Tick the devices to switch between. Each press moves to the next one. With none ticked, it goes through every device.
+Tick the devices to switch between. Each press switches to the next ticked one. With none ticked, it goes through every device.
 
 ### Send a key combination
 
-Type it, such as `ctrl+shift+m`, or press **Record**, press the keys, then **Stop**. It is sent to the app in front, like typing on the keyboard.
+Type it, such as `ctrl+shift+m`, or press **Record**, press the keys, then **Stop**. It is sent to the app in use, like typing on the keyboard.
 
 ### Run a file or program
 
@@ -76,25 +77,25 @@ Choose the file with **Browse…**. Text in the **arguments** box is passed to t
 
 Some plugin actions take a number, such as how far to dim a light. Type it in the box under the step.
 
-## Gestures
+## Ways to press
 
-A gesture is a way to press a button. Each one has its own list of steps. Press **+ Add gesture** to add one.
+One button can do several things, depending on how you press it. Each way has its own list of steps. Press **+ Add another way to press** to add one.
 
-![The gestures that can be added to a button](shot:button-gestures)
+![The ways of pressing that can be added to a button](shot:button-gestures)
 
 * **Press once**
 * **Press twice**, three times or four times
 * **Hold**
 * Presses that end in a hold, such as **Press twice and hold**
 
-With only one gesture the button acts the moment you press it. When you add others, **Press once** has to wait briefly to see whether you press again.
+With only one, the button acts the moment you press it. When you add others, **Press once** has to wait briefly to see whether you press again.
 
 Two settings at the top of the page control the timing:
 
-* **A hold counts after** is how long to keep the button down.
-* **Presses count together when within** is the longest gap between presses. Make it shorter for a quicker response, or longer if double presses are missed.
+* **Holding counts after** is how long to keep the button down.
+* **Double presses must be within** is the longest gap between presses. Make it shorter for a quicker response, or longer if double presses are missed.
 
-A dot beside a gesture means that it has steps. To remove a gesture, select it and press **Remove this gesture**.
+A dot beside a way of pressing means that it has steps. To remove one, select it and press **Remove this way of pressing**.
 
 ## Button settings
 

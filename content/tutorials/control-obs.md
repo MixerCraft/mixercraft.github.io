@@ -14,7 +14,7 @@ shot: plugin-obs
 
 Open **Store › Plugins**, find **OBS Studio** and press **Install**, then **Open**.
 
-On the **Settings** tab, type the password into **WebSocket password**, then press **Activate**.
+On the **Settings** tab, type the password into **WebSocket password**, then press **Turn on**.
 
 Leave **Address** and **Port** blank when OBS runs on the same PC. For OBS on another PC, type that PC's address and let OBS through its firewall.
 

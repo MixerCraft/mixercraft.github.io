@@ -26,4 +26,4 @@ Press **Test**, or the button. Windows moves the sound straight away. Some apps 
 
 * **A button for each device.** Choose the device itself instead, and the button always goes to that one.
 * **Microphones too.** Press **+ Add step** and choose **Cycle default input device**. One press then swaps both.
-* **On a hold.** Press **+ Add gesture**, choose **Hold** and put the step there, so that it never happens by accident.
+* **On a hold.** Press **+ Add another way to press**, choose **Hold** and put the step there, so that it never happens by accident.

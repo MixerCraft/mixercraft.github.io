@@ -26,11 +26,11 @@ Press **Save**.
 
 ## 3. Record your own on the same pad
 
-1. On the same button, press **+ Add gesture** and choose **Hold**.
+1. On the same button, press **+ Add another way to press** and choose **Hold**.
 2. Press **+ Add step** and choose **Record**.
 3. Type a name in **Save as**, such as *Quote*, and choose what to record: your microphone, everything a speaker plays, or one app.
 
-![The hold gesture records while the button is down](shot:crop-buttons)
+![The hold records while the button is down](shot:crop-buttons)
 
 Now hold the pad to record and let go to stop.
 

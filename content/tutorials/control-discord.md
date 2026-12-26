@@ -27,7 +27,7 @@ In MixerCraft, open **Plugins › Discord › Settings**.
 
 ## 3. Connect
 
-With Discord running, press **Activate**. Discord asks for permission: press **Authorize**. You only do this once.
+With Discord running, press **Turn on**. Discord asks for permission: press **Authorize**. You only do this once.
 
 The **Discord** tab says **Connected**, and its switches and strips are live.
 

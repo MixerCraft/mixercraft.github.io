@@ -24,20 +24,20 @@ If you use more than one app for music, tick them all. One fader then moves ever
 
 ## 4. Add your microphone
 
-On another strip, choose your microphone under **Inputs**. Its fader sets the recording level and its mute button is a real mute, whichever app you are talking in.
+On another strip, choose your microphone under **Microphones and other inputs**. Its fader sets the recording level and its mute button is a real mute, whichever app you are talking in.
 
 ## 5. Catch everything else
 
-Two entries under **Follow desktop** are useful on the last faders:
+Two entries under **Changes with what you do** are useful on the last faders:
 
-* **Focus** controls whichever app you are using at that moment.
+* **App in use** controls whichever app you are using.
 * **Master volume** controls everything.
 
 ## 6. Tidy up
 
 * Select a strip's name to type your own, such as *Game*.
 * Press the padlock on the channels you never want to change by accident.
-* Leave **Pickup** on, unless your faders have motors.
+* Leave **Avoid volume jumps** on, unless your faders have motors.
 
 ![A finished mixer](shot:mixer)
 

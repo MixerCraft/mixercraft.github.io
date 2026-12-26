@@ -1,14 +1,15 @@
 [
-  { "shot": "mixer", "alt": "The Mixer page", "caption": "The mixer: a strip for each fader or knob, with level meters, gain, mute, lock and settings." },
+  { "shot": "mixer", "alt": "The Mixer page", "caption": "The mixer: a strip for each fader or knob, with level meters, gain, mute, solo, lock and settings." },
+  { "shot": "mixer-solo", "alt": "A soloed channel on the Mixer page", "caption": "Solo: Spotify is heard alone, and the channels it silenced are dark." },
   { "shot": "assign", "alt": "The list of things a channel can control", "caption": "Choosing what a channel controls. Tick several to drive them together." },
-  { "shot": "channel", "alt": "A channel's fader settings", "caption": "Channel settings: fader curve, range, pickup, lights and outputs." },
+  { "shot": "channel", "alt": "A channel's fader settings", "caption": "Channel settings: fader curve, range, lights and more." },
   { "shot": "buttons", "alt": "The Buttons page", "caption": "Buttons, each showing what it does." },
   { "shot": "button-actions", "alt": "The steps of one button", "caption": "A button's steps, in the order they run." },
   { "shot": "button-chooser", "alt": "Choosing what a button step does", "caption": "Choosing a step for a button." },
   { "shot": "about", "alt": "The About panel", "caption": "About MixerCraft, with links for help." },
   { "shot": "sound", "alt": "The soundboard editor", "caption": "The soundboard editor, with a trimmed sound." },
   { "shot": "profiles", "alt": "The Profiles page", "caption": "Profiles, with the channels of the loaded one." },
-  { "shot": "profile-controls", "alt": "The controls in a profile", "caption": "Editing a profile's controls, with MIDI learn." },
+  { "shot": "profile-controls", "alt": "The controls in a profile", "caption": "Editing a profile's controls, where MixerCraft detects each one as you move it." },
   { "shot": "profile-lights", "alt": "A profile's Lights tab", "caption": "What a profile's lights show unless a channel says otherwise." },
   { "shot": "store-profiles", "alt": "The profile store", "caption": "The profile store." },
   { "shot": "store-plugins", "alt": "The plugin store", "caption": "The plugin store." },
@@ -20,5 +21,5 @@
   { "shot": "plugin-menu", "alt": "A plugin's sub-menus in the list of button actions", "caption": "Plugin actions are sorted into sub-menus." },
   { "shot": "osd", "alt": "The on-screen display", "caption": "The on-screen display, at a level and muted." },
   { "shot": "settings-osd", "alt": "On-screen display settings", "caption": "On-screen display settings." },
-  { "shot": "settings-diagnostics", "alt": "The Diagnostics tab", "caption": "Diagnostics, with every MIDI message as it arrives." }
+  { "shot": "settings-diagnostics", "alt": "The Troubleshooting tab", "caption": "Troubleshooting, with every signal from the controller as it arrives." }
 ]
