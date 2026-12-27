@@ -31,7 +31,7 @@ Its faders are then in the channel list on the [Mixer](/docs/mixer/) page and it
 
 ## A plugin's log
 
-Every plugin has its own, on its **Log** tab.
+Every plugin has its own, on its **Log** tab, with the date and time (UTC) of each line.
 
 ![A plugin's Log tab](shot:plugin-log)
 
