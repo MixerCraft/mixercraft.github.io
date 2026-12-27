@@ -75,7 +75,7 @@ The monitor must support **DDC/CI**. If it is not listed, look for that setting 
 A channel that controls a light from a plugin, such as [Philips Hue or Key Lights](/plugins/), looks different:
 
 * The slider sets brightness and sits in the middle of the strip. There is no meter or gain.
-* **Temp**, **Hue** and **Sat** knobs set the colour. A light has only the knobs it supports.
+* **Temp**, **Hue** and **Sat** knobs set the colour. A light has only the knobs it supports. Drag or scroll one to turn it; its value shows while you do.
 * The bulb switches the light. It is lit when the light is on, and the strip reads **Off** when it is not.
 
 To turn these from your controller, see [Groups](/docs/profiles/).
