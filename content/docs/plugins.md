@@ -62,6 +62,10 @@ Where a plugin's page has levels, such as audio sources or lights, they are stri
 
 The line under the name shows the memory and processor it uses and how long it has been running.
 
+Some strips have a small lamp under the name, which lights while that person or source is active. Discord uses it to show who is speaking.
+
+![](/assets/img/view-strips.svg) **Strips only**, at the top right of a group of strips, shrinks the window to just that group, such as the people in your Discord channel. It has the same **Full view**, wrapping and **Keep on top** buttons as the [mixer's](/docs/mixer/#strips-only).
+
 ## Delete
 
 Press **Turn off**, then **Delete…**. The button is greyed out while the plugin is on. Deleting removes the plugin and keeps its settings, so they are there if you install it again.

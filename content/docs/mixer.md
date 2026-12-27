@@ -36,7 +36,7 @@ If your profile has **Assign** buttons, bring an app to the front and press the 
 * **Top light.** The channel's state at a glance. See [below](#the-light-along-the-top).
 * **Name.** Select it to type your own. Press <kbd>Tab</kbd> in an empty name to accept the suggestion and edit it.
 * **Fader.** Drag it, or move the one on your controller.
-* **Meters.** The sound level, left and right, with a line that holds the peak.
+* **Meters.** The sound level, with a line that holds the peak. There are two, for left and right, or one for a mono source such as a mono microphone.
 * **Gain.** How loud the channel is with its fader at the top. At 50 %, the top of the fader gives half volume. Drag or scroll to change it, and double-click to reset it.
 * **Speaker.** Mute. While muted the speaker is crossed out and the strip gets a red outline.
 * **S.** [Solo](#solo): hear only this channel.
@@ -90,14 +90,16 @@ Use the slider at the bottom right of the window, or **−** and **+** beside it
 
 ![Only the channel strips, with the button back to the full window beside them](shot:mixer-strips)
 
-The window opens just big enough for the strips, at the size you chose with the slider. In one row you can drag it wider or narrower. With **Wrap channels onto rows** on, you can drag it both ways.
+The window opens just big enough for the strips, at the size you chose with the slider. In one row you can drag it wider or narrower. With wrapping on, it opens in two rows and you can drag it both ways.
 
-![](/assets/img/view-pin.svg) **Keep on top**, under the Full view button beside the strips, holds them in front of other windows. It turns blue while pinned; press it again to let other windows cover the strips. The full window is never held on top, and the strips come back pinned or not, as you left them. A game running in exclusive full screen still covers them; choose borderless or windowed in the game if you need both on one screen.
+The button under **Full view** switches between ![](/assets/img/view-row.svg) one row and ![](/assets/img/view-wrap.svg) wrapped rows, and resizes the window to suit. Its picture shows which you have now.
 
-![](/assets/img/view-full.svg) **Full view**, beside the last strip, brings back the menu and the rest of MixerCraft. To change the strip size or wrapping, go back, change it and choose **Strips only** again.
+![](/assets/img/view-pin.svg) **Keep on top**, the last button beside the strips, holds them in front of other windows. It turns blue while pinned; press it again to let other windows cover the strips. The full window is never held on top, and the strips come back pinned or not, as you left them. A game running in exclusive full screen still covers them; choose borderless or windowed in the game if you need both on one screen.
+
+![](/assets/img/view-full.svg) **Full view**, beside the last strip, brings back the menu and the rest of MixerCraft. To change the strip size, go back, change it and choose **Strips only** again, or pinch the strips.
 
 ## Options at the top
 
-**Avoid volume jumps** matters for faders without a motor. If you change a volume with the mouse, the fader on the controller is left in the wrong place. With this on, a fader does nothing until you move it to where the volume already is, then takes over. With it off, the volume jumps to the fader. Each channel can [override it](/docs/channel-settings/#behaviour).
+![](/assets/img/view-smooth.svg) **Avoid volume jumps**, beside the profile name, matters for faders without a motor. If you change a volume with the mouse, the fader on the controller is left in the wrong place. With this on, a fader does nothing until you move it to where the volume already is, then takes over. With it off, the button changes to ![](/assets/img/view-jumps.svg) and the volume jumps to the fader. Each channel can [override it](/docs/channel-settings/#behaviour).
 
-**Wrap channels onto rows** shows every channel at once in several rows. With it off there is one row that scrolls sideways.
+The next button switches between ![](/assets/img/view-row.svg) one row, which scrolls sideways, and ![](/assets/img/view-wrap.svg) **wrapped rows**, which show every channel at once. Its picture shows which you have now.
