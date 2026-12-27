@@ -9,9 +9,9 @@ description: The six pages of MixerCraft and what the status lights mean.
 | Page | What it is for |
 |---|---|
 | [Mixer](/docs/mixer/) | The channels: what each fader controls, its volume, gain, mute, solo and lock |
-| [Profiles](/docs/profiles/) | The controllers MixerCraft knows, and how each is laid out |
 | [Buttons](/docs/buttons/) | Actions for buttons that no channel uses |
 | [Plugins](/docs/plugins/) | Installed plugins, their settings and their own pages |
+| [Profiles](/docs/profiles/) | The controllers MixerCraft knows, and how each is laid out |
 | [Store](/docs/store/) | More profiles and plugins to download |
 | [Settings](/docs/settings/) | Everything else, with logs and troubleshooting |
 

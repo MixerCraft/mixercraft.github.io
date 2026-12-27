@@ -58,7 +58,16 @@ The colours, and the padlock's, are yours to choose in **Settings › General �
 
 ## Solo
 
-Press **S** to hear only that channel. The others of the same kind are muted: other apps for an app, other speakers for a speaker, other microphones for a microphone. Press **S** again to bring them back, leaving muted anything that was muted before. An app that starts while you are soloing is muted too. A spare button can do the same with a [Solo step](/docs/buttons/#solo).
+Press **S** to hear only that channel. The others of the same kind are muted: other apps for an app, other speakers for a speaker, other microphones for a microphone. Press **S** again to bring them back, leaving muted anything that was muted before. An app that starts while you are soloing is muted too.
+
+**Settings › General › Solo** chooses what happens when you press **S** on a second channel:
+
+| Choice | Pressing S on a second channel | Pressing a lit S |
+|---|---|---|
+| **Move the solo to it** (the usual choice) | Only the new one is heard | Puts everything back |
+| **Add it to the solo** | It is heard as well | Drops that one. Dropping the last puts everything back |
+
+Apps, microphones, speakers, lights and each plugin's channels are soloed separately, so soloing a person in Discord leaves your apps alone. A spare button can do the same with a [Solo step](/docs/buttons/#solo).
 
 ## When an app is closed
 

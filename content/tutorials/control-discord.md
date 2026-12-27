@@ -4,7 +4,9 @@ description: Mute, deafen, and a fader for each person in your voice channel.
 need: Discord on the same PC. Setting it up takes about two minutes, once.
 shot: plugin-discord-screen
 ---
-The Discord plugin comes with MixerCraft. Discord only lets an application that you own control your Discord, so you first make a small one of your own.
+First install the plugin: open **Store › Plugins** and press **Install** beside **Discord**.
+
+Discord only lets an application that you own control your Discord, so you first make a small one of your own.
 
 ## 1. Make a Discord application
 

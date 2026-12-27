@@ -10,7 +10,7 @@ Windows lets only one program use a controller at a time. Quit MIDI Mixer from i
 
 ## 2. Load a profile
 
-If your controller is [in the list](/controllers/), use the profile that comes with MixerCraft: open **Profiles**, select it and press **Load**.
+If your controller is [in the list](/controllers/), install its profile from **Store › Profiles** and press **Use**.
 
 If you made your own in MIDI Mixer, export it there. Then press **Import…** in MixerCraft, or drop the file on the window, and press **Load**.
 

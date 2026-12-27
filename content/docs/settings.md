@@ -13,6 +13,7 @@ description: Every setting, tab by tab.
 | **Folders** | Where everything is kept, with a button to open each folder. See [Folders and backup](/docs/folders/) |
 | **Plugins** | Use a different Node.js, and **Import from MIDI Mixer…** |
 | **MIDI controller** | **Use without a MIDI device** hides the warning when no controller is found |
+| **Solo** | [What pressing **S** on a second channel does](/docs/mixer/#solo): **Move the solo to it** or **Add it to the solo** |
 | **Mixer colours** | **Active Channel**, **Muted channel**, **Locked channel** and **Soloed channel**. Pick a colour, or type a hex code or red, green and blue numbers |
 | **Scribble strips** | [Displays above the faders](/docs/scribble-strips/) |
 | **Window and tray** | See below |

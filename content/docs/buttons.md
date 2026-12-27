@@ -47,7 +47,7 @@ For monitors, **Screens** has **Set brightness**, and **Dim and restore**, which
 
 ### Solo
 
-The first press mutes the others of the same kind: other apps for an app, other speakers for a speaker, other microphones for a microphone, or a plugin's other channels in the same group. Soloing a light, room or zone turns the other ones off. The next press puts them back, leaving muted anything that was muted before. Virtual cables are never muted. Switching profile or quitting MixerCraft also ends a solo.
+The first press mutes the others of the same kind: other apps for an app, other speakers for a speaker, other microphones for a microphone, or a plugin's other channels in the same group. Soloing a light, room or zone turns the other ones off. The next press puts them back, leaving muted anything that was muted before. With **Add it to the solo** chosen in [Settings](/docs/mixer/#solo), several Solo buttons can be on at once, and each press drops only its own. Virtual cables are never muted. Switching profile or quitting MixerCraft also ends a solo.
 
 ### Switch to window
 

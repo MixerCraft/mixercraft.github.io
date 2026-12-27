@@ -8,7 +8,7 @@ A profile tells MixerCraft what is on your controller and which controls belong 
 
 Select a profile to view and edit it. That does not load it: your controller keeps using the loaded one until you press **Load**. The lamp then turns green.
 
-A gold **Preset** lamp marks a profile that came with MixerCraft or its store. Presets can be edited like any other.
+A gold **Preset** lamp marks a profile from the store. Presets can be edited like any other.
 
 The list has these buttons:
 

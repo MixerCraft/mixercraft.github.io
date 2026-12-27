@@ -12,7 +12,6 @@ MixerCraft is portable: everything is in folders beside the program.
 | `Themes` | Themes you have made |
 | `Sounds` | Soundboard files. Recordings are in `Sounds\Recordings` |
 | `Logs` | Log files |
-| `Defaults` | The profiles and plugins that come with MixerCraft. Each is copied into your folders once |
 | `Node` | Node.js, which runs plugins |
 
 **Settings › General › Folders** has a button to open each one.

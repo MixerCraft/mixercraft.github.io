@@ -8,11 +8,11 @@ Plug it in and close other programs that use it. Windows lets only one program a
 
 ## 2. Load its profile
 
-Open **Profiles**, choose your controller in the list and press **Load**. The lamp beside it turns green and says **Loaded**.
+Open **Store › Profiles**, find your controller and press **Install**, then **Use**. On the **Profiles** page the lamp beside it turns green and says **Loaded**.
 
 ![The Profiles page with the Behringer X-TOUCH MINI profile loaded](shot:profiles "The loaded profile has a green dot in the list.")
 
-If your controller is not in the list, press **Browse the profile store**. If it is not there either, [teach it to MixerCraft](/tutorials/teach-a-controller/).
+If your controller is not in the store, [teach it to MixerCraft](/tutorials/teach-a-controller/).
 
 ## 3. Check the connection
 

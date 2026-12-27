@@ -9,6 +9,7 @@ A plugin can add faders to the mixer, actions to the Buttons page, and pages of 
 
 ## Install
 
+* With none installed yet, the **Plugins** page offers **Browse the store** and **Install from a file…**.
 * From the [Store](/docs/store/) page: **Store › Plugins**, then **Install**.
 * From a file: drop a `.mc` or `.midiMixerPlugin` file on the window, or press **Install…** on the Plugins page.
 * From MIDI Mixer: **Settings › General › Import from MIDI Mixer…**
