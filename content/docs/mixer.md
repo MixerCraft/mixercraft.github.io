@@ -35,7 +35,7 @@ If your profile has **Assign** buttons, bring an app to the front and press the 
 
 * **Top light.** The channel's state at a glance. See [below](#the-light-along-the-top).
 * **Name.** Select it to type your own. Press <kbd>Tab</kbd> in an empty name to accept the suggestion and edit it.
-* **Fader.** Drag it, or move the one on your controller.
+* **Fader.** Drag it, turn the mouse wheel while the pointer is over it, or move the one on your controller.
 * **Meters.** The sound level, with a line that holds the peak. There are two, for left and right, or one for a mono source such as a mono microphone.
 * **Gain.** How loud the channel is with its fader at the top. At 50 %, the top of the fader gives half volume. Drag or scroll to change it, and double-click to reset it.
 * **Speaker.** Mute. While muted the speaker is crossed out and the strip gets a red outline.
