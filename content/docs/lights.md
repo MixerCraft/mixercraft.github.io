@@ -25,7 +25,7 @@ A channel or button that says **Profile default** follows the profile. Anything 
 | Mute button | Lit while muted |
 | Mute button on a [light channel](/docs/mixer/#light-channels) | Lit while the light is on |
 | Assign button | Lit while the channel has something assigned |
-| Run button | Lit while running |
+| Make default button | Lit while the device is the Windows default |
 | Other buttons | Lit while the button has an action |
 
 ## Make a ring dance to the music

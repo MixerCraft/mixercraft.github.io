@@ -44,7 +44,7 @@ Raise **Double presses must be within** on the [Buttons](/docs/buttons/#ways-to-
 
 ## A plugin does not start
 
-Look at its **Log** tab. Plugins made for a web page instead of Node.js are [not supported](/docs/compatibility/).
+Look at its **Log** tab. For more, set **Detail** to **Detailed** and turn the plugin off and on again. Plugins made for a web page instead of Node.js are [not supported](/docs/compatibility/).
 
 ## People in my call hear nothing
 
@@ -79,6 +79,7 @@ Not sure it is a fault? Ask on our [Discord]({{discord}}) first.
 * what you did, what you expected and what happened
 * your controller, and your versions of MixerCraft and Windows
 * the log file, `Logs\MixerCraft.log`
+* for a problem with a plugin, its log too: **Show in folder** on the plugin's **Log** tab finds it
 
 Messages on screen are short. The log has the same message followed by **Details**, which is what is needed to find the cause.
 

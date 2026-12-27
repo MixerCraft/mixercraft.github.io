@@ -38,7 +38,7 @@ A group is a channel. It joins controls to jobs:
 | **Peak meter** | None | Lights that show the sound level |
 | **Mute** | The button that mutes | Its light |
 | **Assign** | The button that assigns the app in front, or clears the channel | Its light |
-| **Run** | The button that makes the channel's device the default | Its light |
+| **Make default** | A button that makes the channel's speaker or microphone the one Windows uses. On an app channel it does nothing | Its light: the device is the default |
 
 **Volume** is the fader. On a controller with a knob above each fader, put the knob on **Gain**. If the same channel is used for a light, list that knob under **Temperature** as well: MixerCraft uses whichever job suits what the channel controls.
 

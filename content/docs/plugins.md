@@ -25,9 +25,23 @@ The tabs are:
 * **Info.** What it does and how to set it up.
 * **Settings.** Changes take effect the next time the plugin starts. **Restart plugin now** appears when you change one while it is running.
 * **Its own pages**, if it has any, such as **Discord** or **Lights**.
-* **Log.** What it has reported. Look here if it does not work.
+* **Log.** What it has reported. Look here if it does not work. See [A plugin's log](#a-plugins-log).
 
 Its faders are then in the channel list on the [Mixer](/docs/mixer/) page and its actions are on the [Buttons](/docs/buttons/) page, under **Plugins** in both lists.
+
+## A plugin's log
+
+Every plugin has its own, on its **Log** tab.
+
+![A plugin's Log tab](shot:plugin-log)
+
+* **Keep a log** turns it off or on.
+* **Detail** sets how much goes in: **Errors**, **Warnings**, **Information** (the standard), **Detailed** or **Everything**. A change applies to what happens next.
+* Select any of the text with the mouse and press Ctrl and C to copy it, or press **Copy all**.
+* **Open log** opens the log file. **Show in folder** finds it for you, ready to attach to a message.
+* **Clear** empties it.
+
+The files are in the `Logs` folder. Passwords you have typed into a plugin's settings are blanked out, but look through a log before passing it on: it can name your devices, scenes and lights.
 
 ## Sub-menus
 
